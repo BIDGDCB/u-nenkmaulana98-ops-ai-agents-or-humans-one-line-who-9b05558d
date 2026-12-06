@@ -1,4 +1,5 @@
 import os, sys
+# Revision: agents-vs-humans call kept specific and inside the gate.
 ENTRY = 'AI agents earn more by the end of 2027: one agent works 24/7 across a thousand wallets and gigs at near-zero marginal cost, while a human still sells the same eight hours once — volume beats talent when the worker can be copy-pasted.'
 def main():
     out = sys.argv[1] if len(sys.argv) > 1 else "/output/entry.txt"
